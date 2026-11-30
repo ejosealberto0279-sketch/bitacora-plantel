@@ -1,0 +1,16 @@
+{
+  "name": "Bitácora – CAI 18",
+  "short_name": "Bitácora CAI 18",
+  "description": "Registro, pendientes, indicaciones y planeaciones para CAI y jardines de niños.",
+  "lang": "es-MX",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f7f9",
+  "theme_color": "#6b1f3a",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icono.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

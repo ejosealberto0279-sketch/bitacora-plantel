@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="CAI 18">
+  <circle cx="120" cy="120" r="116" fill="#fff" stroke="#6b1f3a" stroke-width="6"/>
+  <g transform="translate(120 104)">
+    <g fill="#fff" stroke="#d9c7a7" stroke-width="2">
+      <ellipse rx="13" ry="40" transform="rotate(0) translate(0 -40)"/>
+      <ellipse rx="13" ry="40" transform="rotate(30) translate(0 -40)"/>
+      <ellipse rx="13" ry="40" transform="rotate(60) translate(0 -40)"/>
+      <ellipse rx="13" ry="40" transform="rotate(90) translate(0 -40)"/>
+      <ellipse rx="13" ry="40" transform="rotate(120) translate(0 -40)"/>
+      <ellipse rx="13" ry="40" transform="rotate(150) translate(0 -40)"/>
+      <ellipse rx="13" ry="40" transform="rotate(180) translate(0 -40)"/>
+      <ellipse rx="13" ry="40" transform="rotate(210) translate(0 -40)"/>
+      <ellipse rx="13" ry="40" transform="rotate(240) translate(0 -40)"/>
+      <ellipse rx="13" ry="40" transform="rotate(270) translate(0 -40)"/>
+      <ellipse rx="13" ry="40" transform="rotate(300) translate(0 -40)"/>
+      <ellipse rx="13" ry="40" transform="rotate(330) translate(0 -40)"/>
+    </g>
+    <circle r="26" fill="#f2b632"/>
+    <circle r="26" fill="none" stroke="#d99a1e" stroke-width="3"/>
+  </g>
+  <text x="120" y="205" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" fill="#6b1f3a">CAI 18</text>
+</svg>
